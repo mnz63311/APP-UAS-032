@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Katalog Buku</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+
+    <div class="logo">
+        <i class="fa-solid fa-book-open"></i>
+        <h2>LITERA</h2>
+    </div>
+
+    <nav>
+        <a href="home-032.html">Beranda</a>
+        <a href="profil-032.html">Profil</a>
+        <a href="transaksi-032.html">Transaksi</a>
+        <a href="index.html" class="active">Login</a>
+    </nav>
+
+</header>
+
+<!-- LOGIN -->
+<section class="book-section">
+
+    <div class="judul">
+        <h2>Login</h2>
+    </div>
+
+    <div class="card" style="max-width:450px; margin:auto; padding:30px;">
+
+        <div style="text-align:center;">
+            <i class="fa-solid fa-user-circle"
+               style="font-size:80px;color:#0d6efd;margin-bottom:20px;">
+            </i>
+        </div>
+
+        <label>Username</label>
+        <input type="text"
+               id="username"
+               placeholder="Masukkan Username"
+               style="width:100%;padding:12px;margin:10px 0 20px;">
+
+        <label>Password</label>
+        <input type="password"
+               id="password"
+               placeholder="Masukkan Password"
+               style="width:100%;padding:12px;margin:10px 0 20px;">
+
+        <button onclick="login()"
+                style="width:100%;
+                padding:12px;
+                background:#0d6efd;
+                color:white;
+                border:none;
+                border-radius:8px;
+                font-size:16px;
+                cursor:pointer;">
+
+            Login
+
+        </button>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© Mutiara Nur Zahra | 251011750032 </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
